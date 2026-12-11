@@ -39,7 +39,7 @@
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [**Margaridas_garden**](https://github.com/Henzo-Hanz/Margaridas_garden) | Gerenciador de senhas amigável, com foco em segurança e confiabilidade | Python, FastAPI |
+| [**Margaridas_garden**](https://github.com/Henzo-Hanz/margaridas-garden) | Gerenciador de senhas amigável, com foco em segurança e confiabilidade | Python, Django, |
 | [**scientific-methodology-help**](https://github.com/Henzo-Hanz/scientific-methodology-help) | Skill de IA que ajuda a compor trabalhos científicos nas normas da ABNT | Prompts / Skills |
 | [**NIT**](https://github.com/Henzo-Hanz/NIT) | Dashboard informativo em mapa sobre espécies litorâneas | Python,Django DRF | 
 
